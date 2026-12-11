@@ -1,7 +1,7 @@
 # Analysis Codes — Saraswathy et al. (2027)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-<!-- Zenodo DOI badge will be added here once v1.0.0 is archived on Zenodo -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25107017.svg)](https://doi.org/10.5281/zenodo.25107017)
 
 This repository contains the complete set of analysis scripts (`R`, `Bash`, and `ImageJ/Fiji` macros) accompanying **Saraswathy et al. (2027)**. All code is distributed under the **MIT License** — you are welcome to reuse and adapt these scripts by citing the original work.
 
@@ -144,7 +144,8 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
   year         = 2027,
   version      = {1.0.0},
   publisher    = {Zenodo},
-  url          = {https://github.com/vishnums007/Analysis_Codes_Saraswathy_et_al_2027}
+  doi          = {10.5281/zenodo.25107017},
+  url          = {https://doi.org/10.5281/zenodo.25107017}
 }
 ```
 

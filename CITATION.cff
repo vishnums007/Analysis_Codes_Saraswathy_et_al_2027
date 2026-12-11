@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you reuse or adapt any code from this repository, please cite the original work (Saraswathy et al., 2027) and this software archive."
 title: "Analysis Codes — Saraswathy et al. (2027)"
 version: "1.0.0"
+doi: "10.5281/zenodo.25107017"
 date-released: "2026-12-11"
 license: MIT
 repository-code: "https://github.com/vishnums007/Analysis_Codes_Saraswathy_et_al_2027"
